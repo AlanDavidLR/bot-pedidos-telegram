@@ -1,0 +1,16 @@
+{
+  "nombre_negocio": "Cafetería Demo",
+  "horario": "Lunes a sábado, 8:00 a 20:00",
+  "productos": [
+    {"id": "cafe-am", "nombre": "Café americano", "categoria": "☕ Bebidas", "precio": 35},
+    {"id": "cafe-lat", "nombre": "Latte", "categoria": "☕ Bebidas", "precio": 52},
+    {"id": "te-chai", "nombre": "Té chai", "categoria": "☕ Bebidas", "precio": 48},
+    {"id": "limonada", "nombre": "Limonada natural", "categoria": "☕ Bebidas", "precio": 30},
+    {"id": "sand-jq", "nombre": "Sándwich de jamón y queso", "categoria": "🥪 Alimentos", "precio": 75},
+    {"id": "baguette", "nombre": "Baguette de pollo", "categoria": "🥪 Alimentos", "precio": 89},
+    {"id": "ensalada", "nombre": "Ensalada de la casa", "categoria": "🥪 Alimentos", "precio": 80},
+    {"id": "pan-choc", "nombre": "Pan de chocolate", "categoria": "🍰 Postres", "precio": 28},
+    {"id": "cheesecake", "nombre": "Rebanada de cheesecake", "categoria": "🍰 Postres", "precio": 65},
+    {"id": "galleta", "nombre": "Galleta de avena", "categoria": "🍰 Postres", "precio": 22}
+  ]
+}
