@@ -20,6 +20,14 @@ CLIENTE                                         DUEÑO
 - **Dueño:** aviso inmediato de cada pedido, `/pedidos` para ver los pendientes y botón para marcar entregado (el cliente recibe el aviso).
 - Los pedidos se guardan en **SQLite** y sobreviven a reinicios.
 
+## Capturas (bot funcionando en Telegram)
+
+| Pedido completo: carrito, confirmación, aviso al dueño y entrega | Bienvenida, menú por categorías y horario |
+|---|---|
+| ![Flujo de un pedido](docs/flujo-pedido.png) | ![Menú y bienvenida](docs/menu-y-bienvenida.png) |
+
+En la captura el mismo usuario hace de cliente y de dueño, por eso los dos mensajes aparecen en el mismo chat. Con cuentas distintas, el aviso del pedido le llega solo al dueño.
+
 ## Puesta en marcha
 
 1. En Telegram habla con **@BotFather** → `/newbot` → copia el *token*.
